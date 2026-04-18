@@ -1,0 +1,76 @@
+@media screen and (min-width: 992px) {
+  /* ---------- Navbar Styles ---------- */
+  .navbar-nav > li > a {
+    padding: 5px 0 !important;
+    margin: 10px;
+  }
+  .navbar-nav > li > a:hover {
+    color: var(--violet-color) !important;
+    background-color: transparent !important;
+  }
+  .navbar-nav > li > a.active {
+    font-weight: 600;
+    color: var(--violet-color) !important;
+  }
+  .navbar-nav > li > a::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--violet-color);
+    transition: width var(--trans-duration);
+  }
+  .navbar-nav > li > a:hover::before,
+  .navbar-nav > li > a.active::before {
+    width: 100%;
+  }
+  .navbar-nav .dropdown-menu {
+    width: 80% !important;
+    left: 10%;
+    max-height: 90vh;
+  }
+  .navbar-nav .dropdown-menu h3 {
+    font-size: 18px;
+  }
+  .navbar-nav .dropdown-menu > .row > .col-12 {
+    background-color: transparent !important;
+  }
+  .navbar-nav .dropdown-menu .res-card::before {
+    display: block;
+  }
+  .navbar-nav .dropdown-menu .villa-card h4,
+  .navbar-nav .dropdown-menu .villa-card span {
+    font-size: 14px;
+  }
+  .navbar-nav .dropdown-menu .villa-card img {
+    width: 64px;
+    height: 64px;
+  }
+  .navbar-nav .dropdown-menu ul li a {
+    font-size: 16px;
+  }
+  .navbar-nav .dropdown-menu .city-cards .city-card h4 {
+    font-size: 18px !important;
+  }
+  .navbar-nav .dropdown-menu .city-cards .city-card span {
+    font-size: 14px;
+  }
+  .navbar-nav .dropdown-menu .res-card p {
+    font-size: 16px;
+  }
+  .navbar-nav .dropdown-menu .res-card h4 {
+    font-size: 18px !important;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .testimonials .carousel-item .item {
+    max-width: 80%;
+  }
+  .testimonials .carousel-control-next i,
+  .testimonials .carousel-control-prev i {
+    display: block !important;
+  }
+}
